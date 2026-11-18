@@ -1,4 +1,7 @@
+<<<<<<< HEAD
+=======
 
+>>>>>>> 771fcfc4459b0de788ca9519955ea56c57b3ff15
 import pandas as pd
 import random
 from pathlib import Path
@@ -78,4 +81,8 @@ class Cerebro:
         else:
             return pd.DataFrame(
                 columns=["nome", "pontos", "acertos", "erros"]
+<<<<<<< HEAD
             )
+=======
+            )
+>>>>>>> 771fcfc4459b0de788ca9519955ea56c57b3ff15

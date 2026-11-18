@@ -1,3 +1,16 @@
+<<<<<<< HEAD
+pergunta;opcao1;opcao2;opcao3;opcao4;resposta
+Qual o monumento famoso pela sua inclinação?;Torre Eiffel;Estátua da Liberdade;Torre de Pisa;Cristo Redentor;Torre de Pisa
+Qual é o maior planeta do Sistema Solar?;Terra;Marte;Júpiter;Saturno;Júpiter
+Quanto é 9 x 8?;64;72;81;89;72
+Quem pintou a Mona Lisa?;Van Gogh;Leonardo da Vinci;Picasso;Michelangelo;Leonardo da Vinci
+Qual é o maior oceano do mundo?;Atlântico;Índico;Ártico;Pacífico;Pacífico
+Depois do futebol, qual o esporte mais popular no Brasil?;Golfe;Vôlei;Basquete;Handebol;Vôlei
+Quantas faces tem um Dodecaedro?;Doze;Seis;Vinte;Dois;Doze
+Quantos ossos temos no nosso corpo?;126;206;18;300;206
+Quem escreveu Dom Casmurro?;Machado de Assis;José de Alencar;Clarice Lispector;Carlos Drummond de Andrade;Machado de Assis
+A que temperatura a água ferve?;200°C;-10°C;0°C;100°C;100°C
+=======
 pergunta;opcao1;opcao2;opcao3;opcao4;resposta;imagem
 Qual é a capital do Brasil?;São Paulo;Brasília;Salvador;Recife;Brasília;
 Qual é o maior planeta do Sistema Solar?;Terra;Marte;Júpiter;Saturno;Júpiter;
@@ -9,3 +22,4 @@ Quantos lados tem um hexágono?;Cinco;Seis;Sete;Oito;Seis;
 Qual é o símbolo químico da água?;CO2;O2;H2O;NaCl;H2O;
 Quem escreveu Dom Casmurro?;Machado de Assis;José de Alencar;Clarice Lispector;Carlos Drummond de Andrade;Machado de Assis;
 Qual é essa marca?;Adidas;Nike;Puma;Reebok;Nike;imagens/nike.png
+>>>>>>> 771fcfc4459b0de788ca9519955ea56c57b3ff15
